@@ -1,0 +1,3 @@
+Bienvenido a nuestra página: ListAnime, la biblioteca definitiva de anime. Aquí, puedes descubrir, calificar, recomendar y guardar tus títulos favoritos de anime de manera personalizada.
+Hoy en dia existe un sin fin de contenido de anime y la cantidad de fanaticos de este genero crecemos dia con dia. Es dificil llevar un seguimiento de lo que vimos o estamos viendo, o simplemente ya no sabemos que ver. Sin mencionar que estamos en una actualidad de velocidad, queremos cosas instantaneas y sin tanto adorno. 
+Descubre, califica, recomienda y guarda tus títulos favoritos, todo en un solo lugar. ¡Prepárate para sumergirte en un mundo de anime sin límites!"
